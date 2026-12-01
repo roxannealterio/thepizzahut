@@ -422,7 +422,7 @@ window.PIZZA_GARDEN = {
   </div>
   <div class="hero-below">
     <div class="wrap hero-copy">
-      <a class="news-pill" href="#about">Under new ownership <b>Meet Phill →</b></a>
+      <a class="news-pill" href="#kids-eat-free">Wednesdays <b>Kids eat free →</b></a>
       <h1>Pizza, pasta &amp; wine in Morningside</h1>
       <div class="hero-ctas">
         <a class="btn btn-red js-order" href="#menu">Order online</a>
@@ -432,6 +432,23 @@ window.PIZZA_GARDEN = {
     </div>
   </div>
   <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+  <!-- KIDS EAT FREE -->
+  <section class="news" id="kids-eat-free" style="background:var(--red)">
+    <div class="wrap news-grid">
+      <div class="sec-head">
+        <span class="news-tag" style="background:var(--cream);color:var(--red)">Every Wednesday</span>
+        <h2><span class="tilt">Kids eat free</span></h2>
+      </div>
+      <div class="prose">
+        <p class="news-lead">Order two pizzas and the kids' pizza is on us.</p>
+        <p>Every Wednesday night, buy any two pizzas and get a kids margherita, ham &amp; cheese or ham &amp; pineapple pizza free. One free kids pizza per family. Just mention it when you order.</p>
+        <div class="hero-ctas" style="margin-top:8px"><a class="btn btn-cream js-book" href="#visit">Book a table</a><a class="btn btn-line-cream js-order" href="#menu">Order online</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="checks slim" aria-hidden="true"></div>
 
   <!-- ABOUT -->
   <section id="about" class="news">
@@ -839,7 +856,7 @@ window.PIZZA_GARDEN = {
   }
 
   /* ---------- ticker ---------- */
-  const words = ["Pizza","Pasta","Spritz","Dine in","Takeaway","Dogs welcome","Gluten-free bases","Vegan cheese","Kids menu"];
+  const words = ["Pizza","Pasta","Spritz","Dine in","Takeaway","Dogs welcome","Gluten-free bases","Vegan cheese","Kids menu","Kids eat free Wednesdays"];
   const run = words.map(w => `<span>${w}</span>`).join("");
   document.getElementById("ticker").innerHTML = run + run;
 
